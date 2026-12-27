@@ -9,7 +9,7 @@ jobs:
         with:
           java-version: '25'
           distribution: 'microsoft'
-      - run: unzip -o project.zip
+      - run: unzip -o "project (1).zip"
       - run: chmod +x gradlew && ./gradlew build
       - uses: actions/upload-artifact@v7
         with:
